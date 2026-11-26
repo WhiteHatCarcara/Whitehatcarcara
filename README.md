@@ -49,12 +49,11 @@ Tecnólogo em **Segurança da Informação** (Senac DF) com experiência prátic
 
 ---
 
-### 📌 Projetos em Destaque neste Portfólio
-*(Abaixo estão os repositórios fixados demonstrando minhas análises técnicas, relatórios de laboratórios e scripts de automação)*
+### 📌 **Projetos em Destaque neste Portfólio**
 
-* 🔍 **[Análise de Tráfego e Detecção de Anomalias (Wireshark)](#)** *(substitua pelo link do seu repo)* — Inspeção de capturas `.pcap` para identificação de varreduras, tráfego malicioso e protocolos suspeitos.
-* 🛡️ **[Laboratórios de Reconhecimento e Vulnerabilidades (Nmap / Metasploit)](#)** *(substitua pelo link do seu repo)* — Documentação técnica de enumeração de serviços, exploração controlada e recomendações de remediação.
-* 🐍 **[Scripts de Automação para Segurança e Redes em Python](#)** *(substitua pelo link do seu repo)* — Ferramentas leves para coleta de informações, análise de logs e suporte à triagem.
+* 🛡️ **[Desafio Medusa & Brute Force no Parrot OS](https://github.com/WhiteHatCarcara/dio-desafio-medusa-parrot-bruteforce)** — Prática de testes de autenticação e brute force em ambiente controlado no Parrot OS, com foco em detecção, endurecimento de acessos e boas práticas defensivas.
+* 🐍 **[Análise e Simulação de Malware em Python (Santander 2025)](https://github.com/WhiteHatCarcara/dio-santander-2025-desafio-malware-python)** — Scripts e estudos em Python voltados ao comportamento de ameaças, automação defensiva e compreensão de vetores de ataque em laboratório.
+* 📚 **[Desvendando o ISSAF](https://github.com/WhiteHatCarcara/Desvendando-o-ISSAF)** — Guia e anotações estruturadas sobre o *Information Systems Security Assessment Framework*, cobrindo metodologia de avaliação, fases de auditoria/teste e documentação técnica.
 
 ---
 ⭐️ *Aberto a oportunidades como Analista de Cibersegurança Júnior, Analista de SOC N1 ou Analista de Segurança da Informação.*
@@ -106,12 +105,11 @@ Associate Degree in **Information Security** (Senac DF) with hands-on experience
 
 ---
 
-### 📌 Featured Portfolio Projects
-*(Pinned repositories below showcase my technical analyses, lab reports, and automation scripts)*
+### 📌 **Featured Portfolio Projects**
 
-* 🔍 **[Network Traffic Analysis & Anomaly Detection (Wireshark)](#)** *(replace with your repo link)* — Inspecting `.pcap` captures to identify network scans, malicious traffic, and suspicious protocols.
-* 🛡️ **[Reconnaissance & Vulnerability Labs (Nmap / Metasploit)](#)** *(replace with your repo link)* — Technical documentation covering service enumeration, controlled exploitation, and remediation guidelines.
-* 🐍 **[Security & Networking Automation Scripts in Python](#)** *(replace with your repo link)* — Lightweight tools for information gathering, log parsing, and triage support.
+* 🛡️ **[Medusa & Brute Force Lab on Parrot OS](https://github.com/WhiteHatCarcara/dio-desafio-medusa-parrot-bruteforce)** — Controlled authentication and brute-force testing in Parrot OS, focusing on access hardening, detection awareness, and defensive controls.
+* 🐍 **[Python Malware & Threat Lab (Santander 2025)](https://github.com/WhiteHatCarcara/dio-santander-2025-desafio-malware-python)** — Python scripts and lab exercises exploring threat behavior, defensive automation, and attack vectors in isolated environments.
+* 📚 **[Unraveling ISSAF](https://github.com/WhiteHatCarcara/Desvendando-o-ISSAF)** — Structured notes and breakdown of the *Information Systems Security Assessment Framework*, covering assessment methodology, testing phases, and security documentation.
 
 ---
 ⭐️ *Open to opportunities as a Junior Cybersecurity Analyst, Tier 1 SOC Analyst, or Information Security Analyst.*
